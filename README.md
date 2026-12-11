@@ -3,7 +3,7 @@
 
 🌱 I’m currently learning java 
 
-💬 Please ask me about java and ... [sex](https://cn.pornhub.com/users/simple_qwq)!
+💬 Please ask me about java 
 
 🤔 I’m looking for help with HTML CSS and JavaScript
 
